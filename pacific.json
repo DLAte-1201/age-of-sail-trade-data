@@ -1,0 +1,56 @@
+{
+  "source": "https://agents.reseorch-ai.com/api/samples/age-of-sail",
+  "credit": "Adapted from Age of Sail Trade Dataset (1400–1850), edition 1.1, by the Age of Sail Trade Dataset contributors. Selected and reformatted for this sample.",
+  "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Commercial reuse and adaptation of the original compilation, arrangement and editorial text with credit, licence link, applicable notices and changes indicated. Linked works retain their own rights.",
+  "records": [
+    {
+      "table": "goods",
+      "good": "Silk",
+      "year_from": 1571,
+      "year_to": 1815,
+      "era": "Manila galleon trade",
+      "origin": "China",
+      "route": "China > Manila > Acapulco",
+      "basis": "Trade",
+      "context": "Silk carried east from Manila reached Acapulco and continued overland across Mexico. Chinese patterns influenced local dress.",
+      "port_ids": "manila acapulco",
+      "record_id": "GB9821E5",
+      "source_url": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815",
+      "source_ids": "S4AA4C8E SD6B1DAB",
+      "snapshot_ids": "PFCD6197 PC88424C"
+    },
+    {
+      "table": "goods",
+      "good": "Silver",
+      "year_from": 1571,
+      "year_to": 1815,
+      "era": "Manila galleon trade",
+      "origin": "New Spain and Peru",
+      "route": "Acapulco > Manila > Asian markets",
+      "basis": "Trade",
+      "context": "Silver moved west from Acapulco to Manila to pay for Asian merchandise, reversing the direction of porcelain shipments.",
+      "port_ids": "acapulco manila",
+      "record_id": "GBC1179D",
+      "source_url": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815",
+      "source_ids": "S4AA4C8E SD6B1DAB",
+      "snapshot_ids": "PC88424C PFCD6197"
+    },
+    {
+      "table": "ports",
+      "port_id": "manila",
+      "period_name": "Manila",
+      "modern_place": "Manila",
+      "region": "Philippines",
+      "year_from": 1571,
+      "year_to": 1815,
+      "era": "Manila galleon trade",
+      "main_goods": "Porcelain, Silk, Silver",
+      "latitude": 14.6,
+      "longitude": 120.98,
+      "coordinate_url": "https://en.wikipedia.org/wiki/Manila",
+      "record_id": "PFCD6197",
+      "source_url": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815",
+      "source_ids": "S4AA4C8E SD6B1DAB S6687C32"
+    }
+  ]
+}

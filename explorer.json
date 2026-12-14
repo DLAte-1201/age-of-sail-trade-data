@@ -1,0 +1,82 @@
+{
+  "name": "Age of Sail Route Explorer",
+  "version": "1.0.0",
+  "release": "https://github.com/DLAte-1201/age-of-sail-trade-data/releases/tag/v1.0.0",
+  "data": {
+    "edition": "1.1",
+    "base_archive": {
+      "@type": "DataDownload",
+      "name": "Free archive with join example",
+      "contentUrl": "https://agents.reseorch-ai.com/datasets/age-of-sail/1.1.1/age-of-sail-trade-sample.zip",
+      "encodingFormat": "application/zip",
+      "contentSize": "20584 bytes",
+      "sha256": "f83dbc125bd085828a490eff0e3f33e989d88867d56bbba05a73b9ccfb2ca775",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "rows": {
+      "goods": 12,
+      "ports": 10,
+      "ships": 5,
+      "timeline": 10,
+      "fieldnotes": 3,
+      "sources": 34
+    },
+    "places": 4,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Age of Sail Trade Dataset by ReSeorch.AI",
+    "catalog": "dataset.json",
+    "join": "goods.snapshot_ids -> ports.record_id",
+    "links": 22,
+    "resolved": 12
+  },
+  "pacific": {
+    "option": "--pacific",
+    "source": "https://agents.reseorch-ai.com/api/samples/age-of-sail",
+    "extract_ids": [
+      "GB9821E5",
+      "GBC1179D",
+      "PFCD6197"
+    ],
+    "base_ids": [
+      "G3A656BA",
+      "PC88424C"
+    ],
+    "features": 2
+  },
+  "full_edition": {
+    "name": "Age of Sail Trade Dataset, 1400–1850",
+    "price": 12,
+    "currency": "USD",
+    "included": false,
+    "core_rows": 312,
+    "port_snapshots": 74,
+    "places": 58,
+    "cargo_rows": 102,
+    "ships": 23,
+    "events": 113,
+    "field_notes": 15,
+    "source_references": 240,
+    "formats": [
+      "xlsx",
+      "csv",
+      "json"
+    ],
+    "url": "https://reseorchai.gumroad.com/l/yowjn"
+  },
+  "sha256": {
+    "README.md": "86e4192c492d00700efed5ff716a36e311c26c86bdc9eb90a22a2267bdc73111",
+    "data/fieldnotes.csv": "c43a8ed0b567616c655a90e8ad3fc766d56ada2fa9e81a1dcf12d4f49cd61886",
+    "data/goods.csv": "740d993a4b5dae4f5f287883cad976541258f306de74a6966860463f15dc600c",
+    "data/ports.csv": "f64ebf82f4b52dad93d4b744b7a43d33589ee3f146be50d5bb3622cef6182f8d",
+    "data/ships.csv": "d0de68c788497f42f8f7d13345191a1467cb0784e52146d90e1f880b40ce2ede",
+    "data/sources.csv": "2931699871d5ffa1ef41274412063aba8af2df7d0e48136ae1c7f567f922fc40",
+    "data/timeline.csv": "4eaddf79645535dfb4aebe313178701fb4c0cebf6d22697edca4694654a48fd1",
+    "dataset.json": "b53e8ab02e30c6ccee752a63768c0d6b11eba3f004f26a8f15fac80ea0c68d8e",
+    "pacific.geojson": "ab0b92474dca89c259c3b3c9957fd48314a97370a5b848a330f4f3e6a036afd2",
+    "pacific.json": "d1a7e71f197d64f858f4f7c762e4fe047560f953b9dee3a8ec90131396247700",
+    "pacific.png": "cd4f3942d6460db04db45a06fd917fe5dc768bb278b3ec3dc971c5ccb3a2d6cb",
+    "ports.geojson": "3888ef11a3935d2fc9fbc24d5c5ff6f64f6379bfe880463e24b518b60bd2a0fc",
+    "routes.py": "eade41fecf60f7bac0c9615d797b31f5f476246581724fcbcfe13e183d50c1b6",
+    "test_routes.py": "1e5daf79d70525d2fc9c792ce37e2314c4dfeb2fd3983a106cb15af6ad4ff3a6"
+  }
+}

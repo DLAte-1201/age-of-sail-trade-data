@@ -1,0 +1,85 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Port": "Acapulco",
+        "Today": "Acapulco",
+        "Region": "Pacific Mexico",
+        "Snapshots": "Acapulco 1571-1815 (Manila galleon trade)",
+        "Cargo": "Porcelain",
+        "Evidence": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815",
+        "marker-color": "#ad4d27",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.88,
+          16.86
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Port": "Amsterdam",
+        "Today": "Amsterdam",
+        "Region": "North Sea",
+        "Snapshots": "Amsterdam 1676 (VOC return fleet) · Amsterdam 1711-1749 (Early 18th century)",
+        "Cargo": "Coffee",
+        "Evidence": "https://www.sabrizain.org/malaya/library/bort.pdf#page=200",
+        "marker-color": "#09686c",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.89,
+          52.37
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Port": "Batavia",
+        "Today": "Jakarta",
+        "Region": "Java Sea",
+        "Snapshots": "Batavia 1619-1699 (17th century VOC trade) · Batavia 1621-1699 (17th century VOC trade)",
+        "Cargo": "Cloves, Coffee, Mace, Nutmeg",
+        "Evidence": "https://www.atlasofmutualheritage.nl/page/2349/ambon",
+        "marker-color": "#09686c",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.83,
+          -6.18
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Port": "Canton",
+        "Today": "Guangzhou",
+        "Region": "Pearl River",
+        "Snapshots": "Canton 1750-1799 (Late 18th century) · Canton 1784-1785 (Empress of China round trip) · Canton 1786 (Company purchasing order) · Canton 1800-1829 (Early 19th century) · Canton 1828 (1828 Canton trade)",
+        "Cargo": "Animal skins, Ginseng, Opium, Porcelain, Raw cotton",
+        "Evidence": "https://resources.metmuseum.org/resources/metpublications/pdf/China_Trade_Porcelain_Patterns_of_Exchange.pdf#page=10",
+        "marker-color": "#09686c",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.26,
+          23.13
+        ]
+      }
+    }
+  ]
+}
