@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 624 768" width="624" height="768" role="img" aria-labelledby="chart-title chart-desc">
+  <title id="chart-title">Canton, 1784 — two of five sample records match</title>
+  <desc id="chart-desc">Proportionate editorial timeline across 80 inclusive calendar years from 1750 through 1829 showing the five records for Canton (now Guangzhou) in ports.csv. Two records match 1784, Late 18th century (1750 to 1799, 50 calendar years, tea, porcelain, woollens) and Empress of China round trip (1784 to 1785, spanning 2 calendar years, ginseng, animal skins, tea, silk, porcelain). Three records do not match 1784, Company purchasing order (1786, 1 calendar year, raw cotton), Early 19th century (1800 to 1829, 30 calendar years, opium), and Canton trade (1828, 1 calendar year, raw cotton, silver). Bar length shows the calendar years covered by each compiled record, not continuous trade volume or ship counts.</desc>
+
+  <!-- Opaque archival paper canvas for pale and dark pages -->
+  <rect x="0.5" y="0.5" width="623" height="767" fill="#FAF7F2" stroke="#D5CEC2" stroke-width="1"/>
+
+  <!-- Editorial header -->
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#1A1917">
+    <text x="32" y="46" font-size="28" font-weight="700">Canton, 1784</text>
+    <text x="32" y="78" font-size="26" font-weight="700"><tspan fill="#B42B1E">Two of five</tspan> sample records match</text>
+  </g>
+  <g font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" fill="#4E535A">
+    <text x="32" y="108">Canton is now Guangzhou.</text>
+    <text x="32" y="131">Bar length shows the calendar years covered by each record.</text>
+  </g>
+
+  <!-- Subtle background tint for the two matching rows -->
+  <rect x="32" y="181" width="560" height="235" fill="#F6EEE9"/>
+
+  <!-- Decade vertical gridlines (x = 32 + (year - 1750) * 7) -->
+  <g stroke="#E4DDD3" stroke-width="1">
+    <line x1="32" y1="181" x2="32" y2="684"/>
+    <line x1="102" y1="181" x2="102" y2="684"/>
+    <line x1="172" y1="181" x2="172" y2="684"/>
+    <line x1="242" y1="181" x2="242" y2="684"/>
+    <line x1="312" y1="181" x2="312" y2="684"/>
+    <line x1="382" y1="181" x2="382" y2="684"/>
+    <line x1="452" y1="181" x2="452" y2="684"/>
+    <line x1="522" y1="181" x2="522" y2="684"/>
+    <line x1="592" y1="181" x2="592" y2="684"/>
+  </g>
+
+  <!-- Plot top hairline and group separator -->
+  <line x1="32" y1="181" x2="592" y2="181" stroke="#D8D0C4" stroke-width="1"/>
+  <line x1="32" y1="416" x2="592" y2="416" stroke="#DDD4C9" stroke-width="1"/>
+
+  <!-- 1784 vertical marker (inclusive calendar year 1784 = x 270..277, center 273.5) -->
+  <rect x="270" y="181" width="7" height="503" fill="#EBC7BD"/>
+  <line x1="273.5" y1="185" x2="273.5" y2="684" stroke="#B42B1E" stroke-width="1.25"/>
+  <rect x="237" y="152" width="73" height="27" rx="3" fill="#B42B1E"/>
+  <polygon points="268,179 279,179 273.5,185" fill="#B42B1E"/>
+  <text x="273.5" y="171" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" fill="#FFFFFF">1784</text>
+
+  <!-- Group 1: Matching records -->
+  <text x="32" y="207" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="0.05em" fill="#B42B1E">MATCHING RECORDS</text>
+
+  <!-- Row 1: PDD96D37 | 1750-1799 | 50 inclusive calendar years (width = 350) -->
+  <g font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+    <text x="32" y="236" font-size="18" font-weight="700" fill="#1A1917">Late 18th century</text>
+    <text x="32" y="259" font-size="16"><tspan font-weight="700" fill="#B42B1E">1750–99</tspan><tspan fill="#4A4F55"> · 50 yr</tspan></text>
+    <text x="32" y="281" font-size="16" fill="#4A4F55">Tea, porcelain, woollens</text>
+  </g>
+  <rect x="32" y="291" width="350" height="22" fill="#B42B1E"/>
+  <circle cx="273.5" cy="302" r="2.8" fill="#FAF7F2"/>
+
+  <!-- Row 2: PF561461 | 1784-1785 | 2 inclusive calendar years (width = 14) -->
+  <rect x="270" y="338" width="14" height="22" fill="#B42B1E"/>
+  <circle cx="273.5" cy="349" r="2.8" fill="#FAF7F2"/>
+  <g font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+    <text x="296" y="354" font-size="18" font-weight="700" fill="#1A1917">Empress of China</text>
+    <text x="296" y="377" font-size="16"><tspan font-weight="700" fill="#B42B1E">1784–85</tspan><tspan fill="#4A4F55"> · Round trip</tspan></text>
+    <text x="296" y="399" font-size="16" fill="#4A4F55">Ginseng, skins, tea, silk, porcelain</text>
+  </g>
+
+  <!-- Group 2: Non-matching records -->
+  <text x="32" y="444" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="0.05em" fill="#5A6068">OTHER RECORDS</text>
+
+  <!-- Row 3: P7101FFB | 1786 | 1 inclusive calendar year (width = 7) -->
+  <rect x="284" y="464" width="7" height="22" fill="#7B8694"/>
+  <g font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+    <text x="304" y="480" font-size="18" font-weight="700" fill="#3A4048">Company purchasing order</text>
+    <text x="304" y="503" font-size="16" fill="#5A6068">1786 · 1 yr · Raw cotton</text>
+  </g>
+
+  <!-- Row 4: P5D32E6A | 1800-1829 | 30 inclusive calendar years (width = 210) -->
+  <g font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+    <text x="382" y="538" font-size="18" font-weight="700" fill="#3A4048">Early 19th century</text>
+    <text x="382" y="561" font-size="16" fill="#5A6068">1800–29 · 30 yr · Opium</text>
+  </g>
+  <rect x="382" y="571" width="210" height="22" fill="#7B8694"/>
+
+  <!-- Row 5: PDF6A283 | 1828 | 1 inclusive calendar year (width = 7) -->
+  <rect x="578" y="619" width="7" height="22" fill="#7B8694"/>
+  <g font-family="'Segoe UI', Arial, Helvetica, sans-serif" text-anchor="end">
+    <text x="566" y="635" font-size="18" font-weight="700" fill="#3A4048">Canton trade</text>
+    <text x="566" y="658" font-size="16" fill="#5A6068">1828 · 1 yr · Raw cotton, silver</text>
+  </g>
+
+  <!-- Timeline axis and decade ticks -->
+  <line x1="32" y1="684" x2="592" y2="684" stroke="#78736A" stroke-width="1.25"/>
+  <g stroke="#78736A" stroke-width="1.25">
+    <line x1="32" y1="684" x2="32" y2="692"/>
+    <line x1="102" y1="684" x2="102" y2="692"/>
+    <line x1="172" y1="684" x2="172" y2="692"/>
+    <line x1="242" y1="684" x2="242" y2="692"/>
+    <line x1="312" y1="684" x2="312" y2="692"/>
+    <line x1="382" y1="684" x2="382" y2="692"/>
+    <line x1="452" y1="684" x2="452" y2="692"/>
+    <line x1="522" y1="684" x2="522" y2="692"/>
+    <line x1="592" y1="684" x2="592" y2="692"/>
+  </g>
+  <line x1="273.5" y1="684" x2="273.5" y2="692" stroke="#B42B1E" stroke-width="1.5"/>
+
+  <g font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15.5" fill="#4E535A" text-anchor="middle">
+    <text x="32" y="712">1750</text>
+    <text x="102" y="712">1760</text>
+    <text x="172" y="712">1770</text>
+    <text x="242" y="712">1780</text>
+    <text x="312" y="712">1790</text>
+    <text x="382" y="712">1800</text>
+    <text x="452" y="712">1810</text>
+    <text x="522" y="712">1820</text>
+    <text x="592" y="712">1830</text>
+  </g>
+
+  <!-- Simplified source and scale note -->
+  <text x="32" y="744" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="16" fill="#5E646C">Source ports.csv · 5 Canton rows · Inclusive years 1750–1829</text>
+</svg>

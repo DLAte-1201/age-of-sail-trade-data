@@ -1,0 +1,111 @@
+{
+  "title": "Canton in 1784",
+  "url": "https://github.com/DLAte-1201/age-of-sail-trade-data/tree/main/places#canton-in-1784",
+  "version": "1.0",
+  "as_of": "2026-12-15",
+  "language": "en",
+  "publisher": "ReSeorch.AI",
+  "licence": "https://creativecommons.org/licenses/by/4.0/",
+  "cost_usd": 0,
+  "ai_assisted": true,
+  "scope": "Public sample only. Dates describe compiled coverage. Points locate modern cities approximately.",
+  "source_edition": "Age of Sail Trade Dataset 1.1",
+  "inputs": {
+    "goods.csv": {
+      "url": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/goods.csv",
+      "sha256": "740d993a4b5dae4f5f287883cad976541258f306de74a6966860463f15dc600c"
+    },
+    "ports.csv": {
+      "url": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv",
+      "sha256": "f64ebf82f4b52dad93d4b744b7a43d33589ee3f146be50d5bb3622cef6182f8d"
+    },
+    "sources.csv": {
+      "url": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv",
+      "sha256": "2931699871d5ffa1ef41274412063aba8af2df7d0e48136ae1c7f567f922fc40"
+    }
+  },
+  "linked_data": {
+    "profile": "PLATO place-centric",
+    "experimental": true,
+    "version": "v0.8.0",
+    "context": "https://raw.githubusercontent.com/pelagios/place-attestation-ontology/b07b1e40fc1d2fd8a9bcb5d99715569e09cf44b2/schemas/plato.context.jsonld",
+    "schema": "https://raw.githubusercontent.com/pelagios/place-attestation-ontology/b07b1e40fc1d2fd8a9bcb5d99715569e09cf44b2/schemas/place-centric.schema.json",
+    "schema_checks": [
+      "v0.8.0",
+      "v0.9.0-alpha.3"
+    ],
+    "cities": 4,
+    "dated_port_records": 10,
+    "undated_locators": 4,
+    "wikidata_city_matches": {
+      "acapulco": "https://www.wikidata.org/wiki/Q81398",
+      "amsterdam": "https://www.wikidata.org/wiki/Q727",
+      "batavia": "https://www.wikidata.org/wiki/Q3630",
+      "canton": "https://www.wikidata.org/wiki/Q16572"
+    },
+    "identity_strength": "closeMatch"
+  },
+  "join_rule": "Pair goods.port_ids and goods.snapshot_ids by position, then match snapshot_id to ports.record_id. Preserve unresolved references.",
+  "comparison_rule": "Select every sample port record for the same port_id whose date range contains the entire cargo range, endpoints included.",
+  "fields": {
+    "cargo_record": "goods.record_id",
+    "snapshot_id": "The paired port reference from goods.snapshot_ids.",
+    "sample_status": "linked or outside sample",
+    "candidates_by_city_and_dates": "Space-separated record IDs, blank when none.",
+    "extra_candidates": "Candidates other than the paired snapshot ID.",
+    "attestation_uri": "The linked record in ports.jsonld, blank when outside the sample."
+  },
+  "free": {
+    "cargo_rows": 12,
+    "port_records": 10,
+    "reference_count": 22,
+    "resolved": 12,
+    "unresolved": 10,
+    "distinct_unresolved_ids": 7,
+    "candidate_count": 19,
+    "extra_candidates": 7
+  },
+  "full_edition": {
+    "included": false,
+    "listed_usd": 12,
+    "url": "https://reseorchai.gumroad.com/l/yowjn",
+    "cargo_rows": 102,
+    "port_records": 74,
+    "reference_count": 137,
+    "resolved": 137,
+    "candidate_count": 148,
+    "extra_candidates": 11
+  },
+  "files": [
+    {
+      "name": "canton.svg",
+      "url": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/canton.svg",
+      "bytes": 7358,
+      "sha256": "9e7e1392baccb1553b35dc7968b878e5d9cb0ace46292e3f853b1c868fe429b2"
+    },
+    {
+      "name": "ports.jsonld",
+      "url": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld",
+      "bytes": 39619,
+      "sha256": "05e6624a0b67cbb21b4810dfa8a605fc3fc0a2e0d43e2c33ab217561ef9b9767"
+    },
+    {
+      "name": "join-audit.csv",
+      "url": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/join-audit.csv",
+      "bytes": 2831,
+      "sha256": "a113e3788baf20ab0144194c05bb0c8e3981455a03d318f000357d74dd8fcccb"
+    },
+    {
+      "name": "check_joins.py",
+      "url": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/check_joins.py",
+      "bytes": 3763,
+      "sha256": "0b8551520469bfa4572a1503e20d1213df0f8b921affc26b0b4ac3f92c44289e"
+    },
+    {
+      "name": "README.md",
+      "url": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/README.md",
+      "bytes": 4538,
+      "sha256": "f5ef8a39350f042a6c02ea69e8a6609a0da07c8bfce7efd2b03431fec5be7a69"
+    }
+  ]
+}

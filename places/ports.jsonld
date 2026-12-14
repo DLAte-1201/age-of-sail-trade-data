@@ -1,0 +1,816 @@
+{
+  "$schema": "https://w3id.org/plato/schemas/place-centric.schema.json",
+  "@context": "https://raw.githubusercontent.com/pelagios/place-attestation-ontology/b07b1e40fc1d2fd8a9bcb5d99715569e09cf44b2/schemas/plato.context.jsonld",
+  "profile": "place-centric",
+  "gazetteer": {
+    "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#collection",
+    "title": "Four trading cities and ten dated port records",
+    "creator": [
+      {
+        "name": "ReSeorch.AI",
+        "@id": "https://reseorch-ai.com/"
+      },
+      {
+        "name": "Age of Sail Trade Dataset contributors"
+      }
+    ],
+    "description": "Teaching extract from the public port sample of Age of Sail Trade Dataset, edition 1.1. The years describe the coverage of each compiled record. They do not establish continuous trade or a dated name. City points locate modern places approximately.",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "1.0",
+    "landingPage": "https://github.com/DLAte-1201/age-of-sail-trade-data/tree/main/places"
+  },
+  "spatialEntities": [
+    {
+      "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#acapulco",
+      "label": "Acapulco",
+      "ccodes": [
+        "MX"
+      ],
+      "attestations": [
+        {
+          "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#locator-acapulco",
+          "names": [
+            {
+              "toponym": "Acapulco"
+            }
+          ],
+          "geometries": [
+            {
+              "geojson": {
+                "type": "Point",
+                "coordinates": [
+                  -99.88,
+                  16.86
+                ]
+              },
+              "role": "https://w3id.org/plato#RepresentativePoint",
+              "spatialPrecision": [
+                "approximate"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=9",
+              "title": "S0BCDFC0 · Acapulco / location",
+              "uri": "https://en.wikipedia.org/wiki/Acapulco",
+              "authorityType": "source"
+            }
+          ],
+          "notes": "Approximate modern city point copied from the public table. No historical harbour position is inferred."
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#PC88424C",
+          "timespans": [
+            {
+              "startEarliest": "1571",
+              "startLatest": "1571",
+              "endEarliest": "1815",
+              "endLatest": "1815",
+              "startPrecision": "year",
+              "endPrecision": "year",
+              "label": "Manila galleon trade"
+            }
+          ],
+          "properties": [
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=2",
+              "label": "period_name",
+              "value": "Acapulco"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=7",
+              "label": "era",
+              "value": "Manila galleon trade"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=8",
+              "label": "main_goods",
+              "value": "Porcelain, Silk, Silver"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=12",
+              "label": "record_id",
+              "value": "PC88424C"
+            }
+          ],
+          "sources": [
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=2",
+              "title": "Age of Sail Trade Dataset 1.1 · public port record PC88424C",
+              "uri": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=2",
+              "licence": "https://creativecommons.org/licenses/by/4.0/",
+              "authorityType": "dataset"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=24",
+              "title": "S4AA4C8E · Porcelain / China",
+              "uri": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815",
+              "authorityType": "source"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=19",
+              "title": "SD6B1DAB · Porcelain / China",
+              "uri": "https://intramuros.gov.ph/2015/01/04/intramuros/",
+              "authorityType": "source"
+            }
+          ],
+          "notes": "Coverage of one compiled record. The date bounds are inclusive. Goods are labels in this record, not amounts or an annual series. The separate city locator uses S0BCDFC0."
+        }
+      ],
+      "identityRelations": [
+        {
+          "object": "http://www.wikidata.org/entity/Q81398",
+          "identityType": "closeMatch",
+          "basis": "Modern city locator only. Historical boundaries and individual wharves are outside the scope of this comparison.",
+          "source": {
+            "title": "Wikidata · Q81398",
+            "uri": "https://www.wikidata.org/wiki/Q81398",
+            "authorityType": "source"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#amsterdam",
+      "label": "Amsterdam",
+      "ccodes": [
+        "NL"
+      ],
+      "attestations": [
+        {
+          "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#locator-amsterdam",
+          "names": [
+            {
+              "toponym": "Amsterdam"
+            }
+          ],
+          "geometries": [
+            {
+              "geojson": {
+                "type": "Point",
+                "coordinates": [
+                  4.89,
+                  52.37
+                ]
+              },
+              "role": "https://w3id.org/plato#RepresentativePoint",
+              "spatialPrecision": [
+                "approximate"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=10",
+              "title": "SA1BA788 · Amsterdam / location",
+              "uri": "https://en.wikipedia.org/wiki/Amsterdam",
+              "authorityType": "source"
+            }
+          ],
+          "notes": "Approximate modern city point copied from the public table. No historical harbour position is inferred."
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#P9CB14A9",
+          "timespans": [
+            {
+              "startEarliest": "1676",
+              "startLatest": "1676",
+              "endEarliest": "1676",
+              "endLatest": "1676",
+              "startPrecision": "year",
+              "endPrecision": "year",
+              "label": "VOC return fleet"
+            }
+          ],
+          "properties": [
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=2",
+              "label": "period_name",
+              "value": "Amsterdam"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=7",
+              "label": "era",
+              "value": "VOC return fleet"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=8",
+              "label": "main_goods",
+              "value": "Tin"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=12",
+              "label": "record_id",
+              "value": "P9CB14A9"
+            }
+          ],
+          "sources": [
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=3",
+              "title": "Age of Sail Trade Dataset 1.1 · public port record P9CB14A9",
+              "uri": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=3",
+              "licence": "https://creativecommons.org/licenses/by/4.0/",
+              "authorityType": "dataset"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=31",
+              "title": "SF18074A · Tin / Malacca consignment",
+              "uri": "https://www.sabrizain.org/malaya/library/bort.pdf#page=200",
+              "authorityType": "source"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=8",
+              "title": "S20C2C81 · Tin / Malacca consignment",
+              "uri": "https://ecommons.cornell.edu/bitstream/1813/57476/1/007.pdf#page=7",
+              "authorityType": "source"
+            }
+          ],
+          "notes": "Coverage of one compiled record. The date bounds are inclusive. Goods are labels in this record, not amounts or an annual series. The separate city locator uses SA1BA788."
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#P3A08EDB",
+          "timespans": [
+            {
+              "startEarliest": "1711",
+              "startLatest": "1711",
+              "endEarliest": "1749",
+              "endLatest": "1749",
+              "startPrecision": "year",
+              "endPrecision": "year",
+              "label": "Early 18th century"
+            }
+          ],
+          "properties": [
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=2",
+              "label": "period_name",
+              "value": "Amsterdam"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=7",
+              "label": "era",
+              "value": "Early 18th century"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=8",
+              "label": "main_goods",
+              "value": "Coffee"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=12",
+              "label": "record_id",
+              "value": "P3A08EDB"
+            }
+          ],
+          "sources": [
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=4",
+              "title": "Age of Sail Trade Dataset 1.1 · public port record P3A08EDB",
+              "uri": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=4",
+              "licence": "https://creativecommons.org/licenses/by/4.0/",
+              "authorityType": "dataset"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=23",
+              "title": "S05ACCE4 · Coffee / Java",
+              "uri": "https://mediarep.org/bitstream/handle/doc/19947/BMCCT_WorkingPaper_003_Krajewski_Coffee-Machine.pdf?sequence=1#page=12",
+              "authorityType": "source"
+            }
+          ],
+          "notes": "Coverage of one compiled record. The date bounds are inclusive. Goods are labels in this record, not amounts or an annual series. The separate city locator uses SA1BA788."
+        }
+      ],
+      "identityRelations": [
+        {
+          "object": "http://www.wikidata.org/entity/Q727",
+          "identityType": "closeMatch",
+          "basis": "Modern city locator only. Historical boundaries and individual wharves are outside the scope of this comparison.",
+          "source": {
+            "title": "Wikidata · Q727",
+            "uri": "https://www.wikidata.org/wiki/Q727",
+            "authorityType": "source"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#batavia",
+      "label": "Jakarta",
+      "ccodes": [
+        "ID"
+      ],
+      "attestations": [
+        {
+          "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#locator-batavia",
+          "names": [
+            {
+              "toponym": "Jakarta"
+            }
+          ],
+          "geometries": [
+            {
+              "geojson": {
+                "type": "Point",
+                "coordinates": [
+                  106.83,
+                  -6.18
+                ]
+              },
+              "role": "https://w3id.org/plato#RepresentativePoint",
+              "spatialPrecision": [
+                "approximate"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=12",
+              "title": "SA091C0A · Jakarta / location",
+              "uri": "https://en.wikipedia.org/wiki/Jakarta",
+              "authorityType": "source"
+            }
+          ],
+          "notes": "Approximate modern city point copied from the public table. No historical harbour position is inferred."
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#P658ACD9",
+          "timespans": [
+            {
+              "startEarliest": "1619",
+              "startLatest": "1619",
+              "endEarliest": "1699",
+              "endLatest": "1699",
+              "startPrecision": "year",
+              "endPrecision": "year",
+              "label": "17th century VOC trade"
+            }
+          ],
+          "properties": [
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=2",
+              "label": "period_name",
+              "value": "Batavia"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=7",
+              "label": "era",
+              "value": "17th century VOC trade"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=8",
+              "label": "main_goods",
+              "value": "Cloves"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=12",
+              "label": "record_id",
+              "value": "P658ACD9"
+            }
+          ],
+          "sources": [
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=10",
+              "title": "Age of Sail Trade Dataset 1.1 · public port record P658ACD9",
+              "uri": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=10",
+              "licence": "https://creativecommons.org/licenses/by/4.0/",
+              "authorityType": "dataset"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=3",
+              "title": "S0F3E7A6 · Cloves / Ambon region",
+              "uri": "https://www.atlasofmutualheritage.nl/page/2349/ambon",
+              "authorityType": "source"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=29",
+              "title": "S83BA21C · Cloves / Ambon region",
+              "uri": "https://www.rijksmuseum.nl/en/collection/node/The-Dutch-East-India-Company-VOC--45d4a3daf93e41baae6017768c3d93df",
+              "authorityType": "source"
+            }
+          ],
+          "notes": "Coverage of one compiled record. The date bounds are inclusive. Goods are labels in this record, not amounts or an annual series. The separate city locator uses SA091C0A."
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#PD3D6B0C",
+          "timespans": [
+            {
+              "startEarliest": "1621",
+              "startLatest": "1621",
+              "endEarliest": "1699",
+              "endLatest": "1699",
+              "startPrecision": "year",
+              "endPrecision": "year",
+              "label": "17th century VOC trade"
+            }
+          ],
+          "properties": [
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=2",
+              "label": "period_name",
+              "value": "Batavia"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=7",
+              "label": "era",
+              "value": "17th century VOC trade"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=8",
+              "label": "main_goods",
+              "value": "Nutmeg, Mace"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=12",
+              "label": "record_id",
+              "value": "PD3D6B0C"
+            }
+          ],
+          "sources": [
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=11",
+              "title": "Age of Sail Trade Dataset 1.1 · public port record PD3D6B0C",
+              "uri": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=11",
+              "licence": "https://creativecommons.org/licenses/by/4.0/",
+              "authorityType": "dataset"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=4",
+              "title": "S575B5D9 · Nutmeg / Banda Islands",
+              "uri": "https://www.atlasofmutualheritage.nl/page/4197/banda-neira",
+              "authorityType": "source"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=3",
+              "title": "S0F3E7A6 · Cloves / Ambon region",
+              "uri": "https://www.atlasofmutualheritage.nl/page/2349/ambon",
+              "authorityType": "source"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=29",
+              "title": "S83BA21C · Cloves / Ambon region",
+              "uri": "https://www.rijksmuseum.nl/en/collection/node/The-Dutch-East-India-Company-VOC--45d4a3daf93e41baae6017768c3d93df",
+              "authorityType": "source"
+            }
+          ],
+          "notes": "Coverage of one compiled record. The date bounds are inclusive. Goods are labels in this record, not amounts or an annual series. The separate city locator uses SA091C0A."
+        }
+      ],
+      "identityRelations": [
+        {
+          "object": "http://www.wikidata.org/entity/Q3630",
+          "identityType": "closeMatch",
+          "basis": "Modern city locator only. Historical boundaries and individual wharves are outside the scope of this comparison.",
+          "source": {
+            "title": "Wikidata · Q3630",
+            "uri": "https://www.wikidata.org/wiki/Q3630",
+            "authorityType": "source"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#canton",
+      "label": "Guangzhou",
+      "ccodes": [
+        "CN"
+      ],
+      "attestations": [
+        {
+          "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#locator-canton",
+          "names": [
+            {
+              "toponym": "Guangzhou"
+            }
+          ],
+          "geometries": [
+            {
+              "geojson": {
+                "type": "Point",
+                "coordinates": [
+                  113.26,
+                  23.13
+                ]
+              },
+              "role": "https://w3id.org/plato#RepresentativePoint",
+              "spatialPrecision": [
+                "approximate"
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=11",
+              "title": "S22E17AA · Guangzhou / location",
+              "uri": "https://en.wikipedia.org/wiki/Guangzhou",
+              "authorityType": "source"
+            }
+          ],
+          "notes": "Approximate modern city point copied from the public table. No historical harbour position is inferred."
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#PDD96D37",
+          "timespans": [
+            {
+              "startEarliest": "1750",
+              "startLatest": "1750",
+              "endEarliest": "1799",
+              "endLatest": "1799",
+              "startPrecision": "year",
+              "endPrecision": "year",
+              "label": "Late 18th century"
+            }
+          ],
+          "properties": [
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=2",
+              "label": "period_name",
+              "value": "Canton"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=7",
+              "label": "era",
+              "value": "Late 18th century"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=8",
+              "label": "main_goods",
+              "value": "Tea, Porcelain, Woollens"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=12",
+              "label": "record_id",
+              "value": "PDD96D37"
+            }
+          ],
+          "sources": [
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=5",
+              "title": "Age of Sail Trade Dataset 1.1 · public port record PDD96D37",
+              "uri": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=5",
+              "licence": "https://creativecommons.org/licenses/by/4.0/",
+              "authorityType": "dataset"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=28",
+              "title": "S73050CD · Tea / China",
+              "uri": "https://resources.metmuseum.org/resources/metpublications/pdf/China_Trade_Porcelain_Patterns_of_Exchange.pdf#page=10",
+              "authorityType": "source"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=34",
+              "title": "S92FB9A1 · Tea / China",
+              "uri": "https://visualizingcultures.mit.edu/rise_fall_canton_01/cw_essay02.html",
+              "authorityType": "source"
+            }
+          ],
+          "notes": "Coverage of one compiled record. The date bounds are inclusive. Goods are labels in this record, not amounts or an annual series. The separate city locator uses S22E17AA."
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#PF561461",
+          "timespans": [
+            {
+              "startEarliest": "1784",
+              "startLatest": "1784",
+              "endEarliest": "1785",
+              "endLatest": "1785",
+              "startPrecision": "year",
+              "endPrecision": "year",
+              "label": "Empress of China round trip"
+            }
+          ],
+          "properties": [
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=2",
+              "label": "period_name",
+              "value": "Canton"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=7",
+              "label": "era",
+              "value": "Empress of China round trip"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=8",
+              "label": "main_goods",
+              "value": "Ginseng, Animal skins, Tea, Silk, Porcelain"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=12",
+              "label": "record_id",
+              "value": "PF561461"
+            }
+          ],
+          "sources": [
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=6",
+              "title": "Age of Sail Trade Dataset 1.1 · public port record PF561461",
+              "uri": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=6",
+              "licence": "https://creativecommons.org/licenses/by/4.0/",
+              "authorityType": "dataset"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=2",
+              "title": "S11560D8 · Ginseng / Atlantic North America",
+              "uri": "https://afe.easia.columbia.edu/special/china_1750_us.htm",
+              "authorityType": "source"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=27",
+              "title": "S9805519 · Ginseng / Atlantic North America",
+              "uri": "https://resources.metmuseum.org/resources/metpublications/pdf/Chinese_Export_Porcelain_The_Metropolitan_Museum_of_Art_Bulletin_v_60_no_3_Winter_2003.pdf#page=41",
+              "authorityType": "source"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=34",
+              "title": "S92FB9A1 · Tea / China",
+              "uri": "https://visualizingcultures.mit.edu/rise_fall_canton_01/cw_essay02.html",
+              "authorityType": "source"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=35",
+              "title": "SEE151A1 · Tea / China trade",
+              "uri": "https://visualizingcultures.mit.edu/rise_fall_canton_01/pdf/cw_essay03.pdf#page=2",
+              "authorityType": "source"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=30",
+              "title": "S6742370 · Tea / China trade",
+              "uri": "https://s-media.nyc.gov/agencies/lpc/arch_reports/123.pdf#page=35",
+              "authorityType": "source"
+            }
+          ],
+          "notes": "Coverage of one compiled record. The date bounds are inclusive. Goods are labels in this record, not amounts or an annual series. The separate city locator uses S22E17AA."
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#P7101FFB",
+          "timespans": [
+            {
+              "startEarliest": "1786",
+              "startLatest": "1786",
+              "endEarliest": "1786",
+              "endLatest": "1786",
+              "startPrecision": "year",
+              "endPrecision": "year",
+              "label": "Company purchasing order"
+            }
+          ],
+          "properties": [
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=2",
+              "label": "period_name",
+              "value": "Canton"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=7",
+              "label": "era",
+              "value": "Company purchasing order"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=8",
+              "label": "main_goods",
+              "value": "Raw cotton"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=12",
+              "label": "record_id",
+              "value": "P7101FFB"
+            }
+          ],
+          "sources": [
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=7",
+              "title": "Age of Sail Trade Dataset 1.1 · public port record P7101FFB",
+              "uri": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=7",
+              "licence": "https://creativecommons.org/licenses/by/4.0/",
+              "authorityType": "dataset"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=22",
+              "title": "SD42C671 · Raw cotton / Western India",
+              "uri": "https://www.lse.ac.uk/Economic-History/Assets/Documents/Research/GEHN/Helsinki/HELSINKIBowen.pdf#page=12",
+              "authorityType": "source"
+            }
+          ],
+          "notes": "Coverage of one compiled record. The date bounds are inclusive. Goods are labels in this record, not amounts or an annual series. The separate city locator uses S22E17AA."
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#P5D32E6A",
+          "timespans": [
+            {
+              "startEarliest": "1800",
+              "startLatest": "1800",
+              "endEarliest": "1829",
+              "endLatest": "1829",
+              "startPrecision": "year",
+              "endPrecision": "year",
+              "label": "Early 19th century"
+            }
+          ],
+          "properties": [
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=2",
+              "label": "period_name",
+              "value": "Canton"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=7",
+              "label": "era",
+              "value": "Early 19th century"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=8",
+              "label": "main_goods",
+              "value": "Opium"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=12",
+              "label": "record_id",
+              "value": "P5D32E6A"
+            }
+          ],
+          "sources": [
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=8",
+              "title": "Age of Sail Trade Dataset 1.1 · public port record P5D32E6A",
+              "uri": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=8",
+              "licence": "https://creativecommons.org/licenses/by/4.0/",
+              "authorityType": "dataset"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=34",
+              "title": "S92FB9A1 · Tea / China",
+              "uri": "https://visualizingcultures.mit.edu/rise_fall_canton_01/cw_essay02.html",
+              "authorityType": "source"
+            }
+          ],
+          "notes": "Coverage of one compiled record. The date bounds are inclusive. Goods are labels in this record, not amounts or an annual series. The separate city locator uses S22E17AA."
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#PDF6A283",
+          "timespans": [
+            {
+              "startEarliest": "1828",
+              "startLatest": "1828",
+              "endEarliest": "1828",
+              "endLatest": "1828",
+              "startPrecision": "year",
+              "endPrecision": "year",
+              "label": "1828 Canton trade"
+            }
+          ],
+          "properties": [
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=2",
+              "label": "period_name",
+              "value": "Canton"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=7",
+              "label": "era",
+              "value": "1828 Canton trade"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=8",
+              "label": "main_goods",
+              "value": "Raw cotton, Silver"
+            },
+            {
+              "property": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#col=12",
+              "label": "record_id",
+              "value": "PDF6A283"
+            }
+          ],
+          "sources": [
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=9",
+              "title": "Age of Sail Trade Dataset 1.1 · public port record PDF6A283",
+              "uri": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/ports.csv#row=9",
+              "licence": "https://creativecommons.org/licenses/by/4.0/",
+              "authorityType": "dataset"
+            },
+            {
+              "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=34",
+              "title": "S92FB9A1 · Tea / China",
+              "uri": "https://visualizingcultures.mit.edu/rise_fall_canton_01/cw_essay02.html",
+              "authorityType": "source"
+            }
+          ],
+          "notes": "Coverage of one compiled record. The date bounds are inclusive. Goods are labels in this record, not amounts or an annual series. The separate city locator uses S22E17AA."
+        }
+      ],
+      "identityRelations": [
+        {
+          "object": "http://www.wikidata.org/entity/Q16572",
+          "identityType": "closeMatch",
+          "basis": "Modern city locator only. Historical boundaries and individual wharves are outside the scope of this comparison.",
+          "source": {
+            "title": "Wikidata · Q16572",
+            "uri": "https://www.wikidata.org/wiki/Q16572",
+            "authorityType": "source"
+          }
+        }
+      ]
+    }
+  ]
+}
