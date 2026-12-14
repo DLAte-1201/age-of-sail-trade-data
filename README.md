@@ -6,6 +6,8 @@
 
 What filled the hold on the way back? Follow porcelain from China through Manila to Acapulco, then trace the silver that paid for it. The arrows show [cargo direction](https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815). Individual ships took different courses.
 
+[**The Silver Run**](cards/#the-silver-run) Three ships, six crates and a target of 30 silver. Watch the eight-second run, try the merchant card recipes in RPG Maker or build your own exchanges from cargo records.
+
 [**Porcelain by Christmas?**](lesson/) A ten-minute map exercise with a printable answer key and two small CSVs. No Python needed.
 
 [**Canton in 1784**](places/#canton-in-1784) One city, one year, two matching port records. Trace the ginseng shipment through the table or explore the four cities in PLATO JSON-LD.

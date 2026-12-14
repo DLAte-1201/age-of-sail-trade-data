@@ -1,0 +1,96 @@
+{
+  "version": "1.0",
+  "title": "The Silver Run",
+  "credit": "Adapted from Age of Sail Trade Dataset 1.1 by ReSeorch.AI and the dataset contributors. Three records shortened to a Pacific crossing. Linked works retain their own rights.",
+  "source": "https://agents.reseorch-ai.com/datasets/age-of-sail",
+  "data_license": "https://creativecommons.org/licenses/by/4.0/",
+  "historical": {
+    "years_in_records": [
+      1571,
+      1815
+    ],
+    "cargo": [
+      {
+        "name": "Silk",
+        "record_id": "GB9821E5",
+        "source_table": "../pacific.json",
+        "segment": [
+          "Manila",
+          "Acapulco"
+        ],
+        "port_snapshot_ids": [
+          "PFCD6197",
+          "PC88424C"
+        ],
+        "evidence": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815"
+      },
+      {
+        "name": "Porcelain",
+        "record_id": "G3A656BA",
+        "source_table": "../data/goods.csv",
+        "segment": [
+          "Manila",
+          "Acapulco"
+        ],
+        "port_snapshot_ids": [
+          "PFCD6197",
+          "PC88424C"
+        ],
+        "evidence": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815"
+      },
+      {
+        "name": "Silver",
+        "record_id": "GBC1179D",
+        "source_table": "../pacific.json",
+        "segment": [
+          "Acapulco",
+          "Manila"
+        ],
+        "port_snapshot_ids": [
+          "PC88424C",
+          "PFCD6197"
+        ],
+        "evidence": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815"
+      }
+    ]
+  },
+  "fictional": {
+    "note": "All quantities, prices, goals, actions and skill IDs are invented for this example.",
+    "stock": {
+      "Silk": 3,
+      "Porcelain": 3
+    },
+    "hold_size": 2,
+    "currency": "Silver",
+    "voyage_prices": [
+      {
+        "Silk": 2,
+        "Porcelain": 6
+      },
+      {
+        "Silk": 5,
+        "Porcelain": 2
+      },
+      {
+        "Silk": 4,
+        "Porcelain": 4
+      }
+    ],
+    "target": 30,
+    "skill_example": {
+      "base_id": 201,
+      "cards": [
+        "Silk",
+        "Porcelain",
+        "Silver"
+      ],
+      "rule": "A Silk or Porcelain skill creates one Silver receipt. Cashing in the receipt draws one card. Set the value of the receipt in your own game."
+    }
+  },
+  "product": {
+    "edition": "1.1",
+    "currency": "USD",
+    "price": 12,
+    "url": "https://reseorchai.gumroad.com/l/yowjn?utm_source=github&utm_medium=example&utm_campaign=merchant_cards"
+  }
+}
