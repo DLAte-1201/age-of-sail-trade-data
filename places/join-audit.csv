@@ -1,0 +1,23 @@
+cargo_record,good,from_year,to_year,port_id,snapshot_id,sample_status,candidates_by_city_and_dates,extra_candidates,attestation_uri
+GF47118C,Animal skins,1784,1784,newyork,P21CF543,outside sample,,,
+GF47118C,Animal skins,1784,1784,canton,PF561461,linked,PDD96D37 PF561461,PDD96D37,https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#PF561461
+G13D73FB,Cloves,1619,1699,ambon,PA2ECCEF,outside sample,,,
+G13D73FB,Cloves,1619,1699,batavia,P658ACD9,linked,P658ACD9,,https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#P658ACD9
+GBF2D127,Coffee,1711,1749,batavia,P03A96A6,outside sample,,,
+GBF2D127,Coffee,1711,1749,amsterdam,P3A08EDB,linked,P3A08EDB,,https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#P3A08EDB
+GBE3577B,Ginseng,1784,1784,newyork,P21CF543,outside sample,,,
+GBE3577B,Ginseng,1784,1784,canton,PF561461,linked,PDD96D37 PF561461,PDD96D37,https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#PF561461
+GC112168,Mace,1621,1699,banda,PC228E16,outside sample,,,
+GC112168,Mace,1621,1699,batavia,PD3D6B0C,linked,P658ACD9 PD3D6B0C,P658ACD9,https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#PD3D6B0C
+GB5502A0,Nutmeg,1621,1699,banda,PC228E16,outside sample,,,
+GB5502A0,Nutmeg,1621,1699,batavia,PD3D6B0C,linked,P658ACD9 PD3D6B0C,P658ACD9,https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#PD3D6B0C
+G8D91C8B,Opium,1800,1829,canton,P5D32E6A,linked,P5D32E6A,,https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#P5D32E6A
+G3A656BA,Porcelain,1571,1815,manila,PFCD6197,outside sample,,,
+G3A656BA,Porcelain,1571,1815,acapulco,PC88424C,linked,PC88424C,,https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#PC88424C
+G8373FAE,Porcelain,1750,1799,canton,PDD96D37,linked,PDD96D37,,https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#PDD96D37
+G8373FAE,Porcelain,1750,1799,london,P2F90C53,outside sample,,,
+GEE40045,Porcelain,1785,1785,canton,PF561461,linked,PDD96D37 PF561461,PDD96D37,https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#PF561461
+GEE40045,Porcelain,1785,1785,newyork,P21CF543,outside sample,,,
+G7C0976C,Raw cotton,1786,1786,bombay,PEE9B787,outside sample,,,
+G7C0976C,Raw cotton,1786,1786,canton,P7101FFB,linked,PDD96D37 P7101FFB,PDD96D37,https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#P7101FFB
+G7476376,Raw cotton,1828,1828,canton,PDF6A283,linked,P5D32E6A PDF6A283,P5D32E6A,https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld#PDF6A283
