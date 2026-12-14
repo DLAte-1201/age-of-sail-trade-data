@@ -6,6 +6,8 @@
 
 What filled the hold on the way back? Follow porcelain from China through Manila to Acapulco, then trace the silver that paid for it. The arrows show [cargo direction](https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815). Individual ships took different courses.
 
+[**Porcelain by Christmas?**](lesson/) A ten-minute map exercise with a printable answer key and two small CSVs. No Python needed.
+
 ## Follow a cargo
 
 Unzip the explorer and run these commands in its folder with Python 3.10 or later. Everything runs offline with the standard library.

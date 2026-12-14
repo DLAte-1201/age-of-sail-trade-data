@@ -1,0 +1,4 @@
+cargo_id,cargo,from_port,to_port,from_snapshot,to_snapshot,start_year,end_year,evidence_type,cargo_source,period_source
+G3A656BA,Porcelain,Manila,Acapulco,PFCD6197,PC88424C,1571,1815,Trade,https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815,https://intramuros.gov.ph/2015/01/04/intramuros/
+GB9821E5,Silk,Manila,Acapulco,PFCD6197,PC88424C,1571,1815,Trade,https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815,https://intramuros.gov.ph/2015/01/04/intramuros/
+GBC1179D,Silver,Acapulco,Manila,PC88424C,PFCD6197,1571,1815,Trade,https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815,https://intramuros.gov.ph/2015/01/04/intramuros/
