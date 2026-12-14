@@ -1,0 +1,5 @@
+source,from_port,to_port,low,high,occasional,unit,qualification,reference,url
+A,Manila,Acapulco,5,6,,calendar months,favourable weather,Navigation treatise | second point | p. 32,https://www.gutenberg.org/cache/epub/16086/pg16086-images.html#d0e377
+B,Acapulco,Manila,60,90,,days,westbound classroom estimate,CSUSB | unit 4.2 | p. 26,https://www.csusb.edu/sites/default/files/California%20Indians%2C%20Explorers%2C%20Missions%20and%20Ranchos%20Unit%204.2.pdf#page=26
+B,Manila,Acapulco,7,9,,calendar months,eastbound classroom estimate,CSUSB | unit 4.2 | p. 26,https://www.csusb.edu/sites/default/files/California%20Indians%2C%20Explorers%2C%20Missions%20and%20Ranchos%20Unit%204.2.pdf#page=26
+C,Manila,Acapulco,5,7,8,calendar months,occasional longer crossing in separate column,Arteaga et al. | 2020 paper | p. 6,https://cmepr.gmu.edu/wp-content/uploads/2020/09/SSRN-id3693463.pdf#page=7

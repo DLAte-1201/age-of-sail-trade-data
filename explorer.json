@@ -64,7 +64,7 @@
     "url": "https://reseorchai.gumroad.com/l/yowjn"
   },
   "sha256": {
-    "README.md": "86e4192c492d00700efed5ff716a36e311c26c86bdc9eb90a22a2267bdc73111",
+    "README.md": "4b4bad233557d1b14e3429af5a358b152a5b0f48da8628cd197a8ee2daf22510",
     "data/fieldnotes.csv": "c43a8ed0b567616c655a90e8ad3fc766d56ada2fa9e81a1dcf12d4f49cd61886",
     "data/goods.csv": "740d993a4b5dae4f5f287883cad976541258f306de74a6966860463f15dc600c",
     "data/ports.csv": "f64ebf82f4b52dad93d4b744b7a43d33589ee3f146be50d5bb3622cef6182f8d",
@@ -77,6 +77,17 @@
     "pacific.png": "cd4f3942d6460db04db45a06fd917fe5dc768bb278b3ec3dc971c5ccb3a2d6cb",
     "ports.geojson": "3888ef11a3935d2fc9fbc24d5c5ff6f64f6379bfe880463e24b518b60bd2a0fc",
     "routes.py": "eade41fecf60f7bac0c9615d797b31f5f476246581724fcbcfe13e183d50c1b6",
-    "test_routes.py": "1e5daf79d70525d2fc9c792ce37e2314c4dfeb2fd3983a106cb15af6ad4ff3a6"
+    "test_routes.py": "1e5daf79d70525d2fc9c792ce37e2314c4dfeb2fd3983a106cb15af6ad4ff3a6",
+    "lesson/acapulco-by-christmas.pdf": "1674bbe43ceb12ae58dc4d18e4eb98689d5cd383ddf98c1aed598f27e525787e",
+    "lesson/cargoes.csv": "84748b40920c33214cfb368af4da8618b689ca820ab73ea57086939dd3a169ba",
+    "lesson/crossings.csv": "8fa06d0621ca0623336946b80efe951b75cf0192c34204320217987b9ea46cda",
+    "lesson/lesson.json": "d420640aa54c4f2e5bc245bc2cb623894b73ba605830cac097167bc012cf2da5",
+    "lesson/README.md": "4db07de21d9158e5d6393d0199b6918edeafa2ea90a669679cded81d9500910b"
+  },
+  "teaching_resource": {
+    "name": "Porcelain by Christmas?",
+    "url": "https://github.com/DLAte-1201/age-of-sail-trade-data/tree/main/lesson",
+    "manifest": "lesson/lesson.json",
+    "included_in_release_zip": false
   }
 }
