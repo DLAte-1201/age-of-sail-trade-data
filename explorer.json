@@ -3,14 +3,14 @@
   "version": "1.0.0",
   "release": "https://github.com/DLAte-1201/age-of-sail-trade-data/releases/tag/v1.0.0",
   "data": {
-    "edition": "1.1",
+    "edition": "1.2",
     "base_archive": {
       "@type": "DataDownload",
       "name": "Free archive with join example",
-      "contentUrl": "https://agents.reseorch-ai.com/datasets/age-of-sail/1.1.1/age-of-sail-trade-sample.zip",
+      "contentUrl": "https://agents.reseorch-ai.com/datasets/age-of-sail/1.2/age-of-sail-trade-sample.zip",
       "encodingFormat": "application/zip",
-      "contentSize": "20584 bytes",
-      "sha256": "f83dbc125bd085828a490eff0e3f33e989d88867d56bbba05a73b9ccfb2ca775",
+      "contentSize": "22498 bytes",
+      "sha256": "7c518b4bddac59a3bc5eba0df1eeeb7c01da605ddd13fbd6156db0cf428dbc96",
       "license": "https://creativecommons.org/licenses/by/4.0/"
     },
     "rows": {
@@ -19,7 +19,7 @@
       "ships": 5,
       "timeline": 10,
       "fieldnotes": 3,
-      "sources": 34
+      "sources": 35
     },
     "places": 4,
     "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -44,34 +44,43 @@
     "features": 2
   },
   "full_edition": {
-    "name": "Age of Sail Trade Dataset, 1400–1850",
+    "name": "Age of Sail Trade Dataset (1400–1850), Edition 1.2 — 419 Historical Records in CSV, JSON and XLSX",
+    "edition": "1.2",
     "price": 12,
     "currency": "USD",
     "included": false,
-    "core_rows": 312,
-    "port_snapshots": 74,
-    "places": 58,
-    "cargo_rows": 102,
-    "ships": 23,
+    "historical_records": 419,
+    "port_snapshots": 78,
+    "places": 59,
+    "cargo_rows": 106,
+    "ships": 29,
     "events": 113,
+    "prices": 60,
+    "freight_quotes": 9,
+    "passages": 24,
     "field_notes": 15,
-    "source_references": 240,
+    "source_references": 258,
+    "total_records": 692,
     "formats": [
       "xlsx",
       "csv",
       "json"
     ],
-    "url": "https://reseorchai.gumroad.com/l/yowjn"
+    "url": "https://reseorchai.gumroad.com/l/yowjn",
+    "free_sample": [
+      "https://reseorchai.gumroad.com/l/drdjdn",
+      "https://agents.reseorch-ai.com/datasets/age-of-sail/1.2/age-of-sail-trade-sample.zip"
+    ]
   },
   "sha256": {
-    "README.md": "4b4bad233557d1b14e3429af5a358b152a5b0f48da8628cd197a8ee2daf22510",
-    "data/fieldnotes.csv": "c43a8ed0b567616c655a90e8ad3fc766d56ada2fa9e81a1dcf12d4f49cd61886",
-    "data/goods.csv": "740d993a4b5dae4f5f287883cad976541258f306de74a6966860463f15dc600c",
-    "data/ports.csv": "f64ebf82f4b52dad93d4b744b7a43d33589ee3f146be50d5bb3622cef6182f8d",
-    "data/ships.csv": "d0de68c788497f42f8f7d13345191a1467cb0784e52146d90e1f880b40ce2ede",
-    "data/sources.csv": "2931699871d5ffa1ef41274412063aba8af2df7d0e48136ae1c7f567f922fc40",
-    "data/timeline.csv": "4eaddf79645535dfb4aebe313178701fb4c0cebf6d22697edca4694654a48fd1",
-    "dataset.json": "b53e8ab02e30c6ccee752a63768c0d6b11eba3f004f26a8f15fac80ea0c68d8e",
+    "README.md": "487f4c24853f2409f034c751ab525060f6e2f479f6fc47a554ec544ca8675557",
+    "data/fieldnotes.csv": "d81e2260b76f2b033a34097edb1b82bcacb602d578091515a2a01e0a29e5ce1a",
+    "data/goods.csv": "68d1fb9bbc2b39a86652f067e3364ffe8f7afb21cbdf5a1d69a02ef7e6307421",
+    "data/ports.csv": "774fe547ea83df45b3ba1419a0fe32669bcd1feca2ea0130b2c0f809239686d1",
+    "data/ships.csv": "a77e4dc41f6a31bf80d6e695d81bc6b5f9fd1c547744814f99380b53e243e3c1",
+    "data/sources.csv": "4106b7e45fb6a23b64ed8242c8adf72e482fd35c336b9cb2a08333537107de92",
+    "data/timeline.csv": "745a6347e3f0754d70d71501baae753870e8fda449549515636e286f83c9d1ac",
+    "dataset.json": "8a7d5fd364b4385ab9e13a656a0d6ecc40e3d4610026ce04121e265659e910e9",
     "pacific.geojson": "ab0b92474dca89c259c3b3c9957fd48314a97370a5b848a330f4f3e6a036afd2",
     "pacific.json": "d1a7e71f197d64f858f4f7c762e4fe047560f953b9dee3a8ec90131396247700",
     "pacific.png": "cd4f3942d6460db04db45a06fd917fe5dc768bb278b3ec3dc971c5ccb3a2d6cb",
