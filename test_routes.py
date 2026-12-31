@@ -117,7 +117,7 @@ class SampleRunTests(unittest.TestCase):
         self.assertEqual(collection["matched_rows"], 3)
         self.assertEqual([f["properties"]["site"] for f in collection["features"]], ["acapulco", "canton"])
         acapulco = collection["features"][0]
-        self.assertEqual(acapulco["geometry"]["coordinates"], [-99.88, 16.86])  # [lon, lat]
+        self.assertEqual(acapulco["geometry"]["coordinates"], [-99.88, 16.86])
         self.assertEqual([c["record_id"] for c in acapulco["properties"]["cargo"]], ["G3A656BA"])
         canton = collection["features"][1]
         snapshots = canton["properties"]["snapshots"]
@@ -216,7 +216,7 @@ class FixtureTests(unittest.TestCase):
         self.assertIn("port nowhere: UNRESOLVED (no ports.csv row with port_id 'nowhere')", report)
         self.assertIn("unresolved snapshot_ids: PX99 (no ports.csv record_id match)", report)
         self.assertIn("unresolved source_ids: SX99 (no sources.csv match)", report)
-        self.assertIn("evidence: https://example.com/gt1", report)  # fell back to the cargo row URL
+        self.assertIn("evidence: https://example.com/gt1", report)
         self.assertIn("unresolved ids kept visible: PX99, SX99, nowhere", report)
 
     def test_cargo_row_ordering(self):
@@ -274,7 +274,7 @@ class FixtureTests(unittest.TestCase):
             done = run_routes("--data", tmp, "tea")
             self.assertNotEqual(done.returncode, 0)
             self.assertIn("mixed editions", done.stderr)
-        write_fixture(self.data_dir, prefix=routes.SAMPLE_PREFIX)  # plain + free ZIP
+        write_fixture(self.data_dir, prefix=routes.SAMPLE_PREFIX)
         self.assertIn("mixed editions", run_routes("--data", str(self.data_dir), "tea").stderr)
 
     def test_missing_data_dir_is_reported(self):

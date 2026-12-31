@@ -1,7 +1,16 @@
 {
   "name": "Age of Sail Route Explorer",
-  "version": "1.0.0",
-  "release": "https://github.com/DLAte-1201/age-of-sail-trade-data/releases/tag/v1.0.0",
+  "distribution": "Repository source tree",
+  "legacy_release": {
+    "version": "1.0.0",
+    "data_edition": "1.1",
+    "omitted": [
+      "cards/",
+      "lesson/",
+      "places/"
+    ],
+    "url": "https://github.com/DLAte-1201/age-of-sail-trade-data/releases/tag/v1.0.0"
+  },
   "data": {
     "edition": "1.2",
     "base_archive": {
@@ -73,7 +82,7 @@
     ]
   },
   "sha256": {
-    "README.md": "487f4c24853f2409f034c751ab525060f6e2f479f6fc47a554ec544ca8675557",
+    "README.md": "d95be673f1f358718ab14679db1417f55316d8daf9f7cb008b1cd848150f13f1",
     "data/fieldnotes.csv": "d81e2260b76f2b033a34097edb1b82bcacb602d578091515a2a01e0a29e5ce1a",
     "data/goods.csv": "68d1fb9bbc2b39a86652f067e3364ffe8f7afb21cbdf5a1d69a02ef7e6307421",
     "data/ports.csv": "774fe547ea83df45b3ba1419a0fe32669bcd1feca2ea0130b2c0f809239686d1",
@@ -82,16 +91,23 @@
     "data/timeline.csv": "745a6347e3f0754d70d71501baae753870e8fda449549515636e286f83c9d1ac",
     "dataset.json": "8a7d5fd364b4385ab9e13a656a0d6ecc40e3d4610026ce04121e265659e910e9",
     "pacific.geojson": "ab0b92474dca89c259c3b3c9957fd48314a97370a5b848a330f4f3e6a036afd2",
-    "pacific.json": "d1a7e71f197d64f858f4f7c762e4fe047560f953b9dee3a8ec90131396247700",
+    "pacific.json": "4f0859b9a9266a8dff7ad8de2ae2b07163946543a8d40ad8f488a6b2837c5faf",
     "pacific.png": "cd4f3942d6460db04db45a06fd917fe5dc768bb278b3ec3dc971c5ccb3a2d6cb",
-    "ports.geojson": "3888ef11a3935d2fc9fbc24d5c5ff6f64f6379bfe880463e24b518b60bd2a0fc",
-    "routes.py": "eade41fecf60f7bac0c9615d797b31f5f476246581724fcbcfe13e183d50c1b6",
-    "test_routes.py": "1e5daf79d70525d2fc9c792ce37e2314c4dfeb2fd3983a106cb15af6ad4ff3a6",
+    "ports.geojson": "730149625268b05528a3ac391cf335fa4119c67504bd3570210ef0bbf9f5a0ff",
+    "routes.py": "69155461ef27d8754ec02a06e8961694e5f51e77c832da74466e0a95fb5ad113",
+    "test_routes.py": "ee65df2ebaf1222af22333f3702ef86ef22c3160bf480492fd311ac96b045381",
     "lesson/acapulco-by-christmas.pdf": "1674bbe43ceb12ae58dc4d18e4eb98689d5cd383ddf98c1aed598f27e525787e",
     "lesson/cargoes.csv": "84748b40920c33214cfb368af4da8618b689ca820ab73ea57086939dd3a169ba",
     "lesson/crossings.csv": "8fa06d0621ca0623336946b80efe951b75cf0192c34204320217987b9ea46cda",
     "lesson/lesson.json": "d420640aa54c4f2e5bc245bc2cb623894b73ba605830cac097167bc012cf2da5",
-    "lesson/README.md": "4db07de21d9158e5d6393d0199b6918edeafa2ea90a669679cded81d9500910b"
+    "lesson/README.md": "4db07de21d9158e5d6393d0199b6918edeafa2ea90a669679cded81d9500910b",
+    "source_access.json": "37d431740a65d5811bc485808d7d5268f89183cd4b245923299e55d32a69e907",
+    "places/manifest.json": "083916183bb06c444f24bc0663cc4dbfe0384d01cc11068a5d50598973c7c671",
+    "cards/silver-run.zip": "3a97db54f391e87e212e0493387fcf076f2e5bb837579364682a8d4087d3ee15",
+    "cards/cargo.json": "c8434ecfd0acb8681bd812bcdf89da528a90092ca89fcedd5290a7b688a7f41f",
+    "cards/recipe.py": "719e2fb0aada1a73e8e9f2868f9098aaf000026d0cbb2580360c3650c8d3f9ae",
+    "cards/README.md": "e56779bc054e2acadd466c9ef2a9978404fff9b877ca3afd5167ba5b99d102e9",
+    "cards/voyages.gif": "a5ae8c0d79a8840edea0d271f3de4d9c78314750c95704e4364f6ba9bdad15f4"
   },
   "teaching_resource": {
     "name": "Porcelain by Christmas?",

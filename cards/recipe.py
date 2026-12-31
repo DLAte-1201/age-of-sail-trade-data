@@ -40,6 +40,8 @@ def cargo_rows(data, table):
         if not required <= set(reader.fieldnames or []):
             raise ValueError("Select a goods CSV with the dataset's original headers.")
         for row in reader:
+            if not all((row[name] or "").strip() for name in required):
+                raise ValueError(f"Missing cargo, route, source or identifiers in row {reader.line_num}.")
             key = row["record_id"]
             years = int(row["year_from"]),int(row["year_to"])
             if not key or key in seen or years[1]<years[0] or not row["good"].strip():
@@ -48,7 +50,6 @@ def cargo_rows(data, table):
             yield (key,row["good"],tuple(row["snapshot_ids"].split()),*years,row["route"],row["source_url"])
 
 def matches(rows):
-    # Each unordered record pair appears once. The CSV order isn't a sailing schedule.
     for a,b in itertools.combinations(rows,2):
         if len(a[2])!=2 or a[2][0]==a[2][1] or a[2]!=b[2][::-1] or a[1]==b[1]:
             continue

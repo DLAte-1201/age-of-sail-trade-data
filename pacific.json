@@ -1,5 +1,8 @@
 {
   "source": "https://agents.reseorch-ai.com/api/samples/age-of-sail",
+  "coordinate_sources": {
+    "S6687C32": "https://en.wikipedia.org/wiki/Manila"
+  },
   "credit": "Adapted from Age of Sail Trade Dataset (1400–1850), edition 1.1, by the Age of Sail Trade Dataset contributors. Selected and reformatted for this sample.",
   "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Commercial reuse and adaptation of the original compilation, arrangement and editorial text with credit, licence link, applicable notices and changes indicated. Linked works retain their own rights.",
   "records": [

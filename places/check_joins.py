@@ -12,6 +12,9 @@ import sys
 def table(folder, name, prefix):
     with (folder / (prefix + name + ".csv")).open(encoding="utf-8-sig", newline="") as handle:
         rows = list(csv.DictReader(handle))
+    for line, row in enumerate(rows, start=2):
+        if None in row or None in row.values():
+            raise ValueError(f"Wrong number of columns in {name} row {line}")
     ids = {r["record_id"] for r in rows}
     if not ids or "" in ids or len(ids) != len(rows):
         raise ValueError(f"Missing or duplicate {name} record IDs")
@@ -57,7 +60,7 @@ def main():
     args = p.parse_args()
     try:
         rows = compare(args.data)
-    except (ValueError, OSError, KeyError) as error:
+    except (ValueError, OSError, KeyError, csv.Error) as error:
         p.error(str(error))
     if args.csv:
         sys.stdout.reconfigure(encoding="utf-8", newline="")

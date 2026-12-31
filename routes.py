@@ -5,15 +5,15 @@ Read the ports, goods and sources tables from this kit, the original free ZIP
 or the full edition. Use one extracted folder at a time. The Pacific demo
 also reads the three public preview records packaged in pacific.json.
 
-  python -B routes.py porcelain
-  python -B routes.py "raw cotton" --geojson > cotton.geojson
-  python -B routes.py --data path/to/tables tea
-  python -B routes.py --pacific
+  python3 routes.py --from "New York" --to Canton --year 1784
+  python3 routes.py --pacific --from Manila --to Acapulco --year 1700
+  python3 routes.py "raw cotton" --geojson > cotton.geojson
+  python3 routes.py --data data porcelain
 
-Each matching cargo row prints its dates, route, every linked port and one
-evidence URL. Ports are linked by goods.port_ids (site) and goods.snapshot_ids
-(exact period snapshot, joined on ports.record_id). Unresolved ids are kept
-explicitly visible in both the text and the GeoJSON output.
+Use --from, --to and --year together to find named places in route order.
+Both endpoints of the date range count. A period match need not be a voyage
+in that year. The route report lists each cargo citation once. A cargo-only
+search shows port details and the first citation for each row.
 
 Python 3.10+, standard library only.
 """
@@ -23,11 +23,12 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+from functools import cache
 from pathlib import Path
 
 PRODUCT_PREFIX = "age-of-sail-trade-1400-1850-"
 SAMPLE_PREFIX = "age-of-sail-trade-sample-"
-PREFIXES = ("", SAMPLE_PREFIX, PRODUCT_PREFIX)  # plain, free ZIP, paid CSV layouts
+PREFIXES = ("", SAMPLE_PREFIX, PRODUCT_PREFIX)
 TABLES = ("ports", "goods", "sources")
 DEFAULT_DATA = Path(__file__).resolve().parent / "data"
 PACIFIC_JSON = Path(__file__).resolve().parent / "pacific.json"
@@ -43,6 +44,9 @@ def table_paths(data_dir: Path) -> dict[str, Path]:
     """Paths of the three tables from exactly one edition layout; mixed editions are rejected."""
     found = {p: {t: data_dir / f"{p}{t}.csv" for t in TABLES if (data_dir / f"{p}{t}.csv").is_file()} for p in PREFIXES}
     used = [p for p in PREFIXES if found[p]]
+    inner = data_dir / SAMPLE_PREFIX.rstrip("-")
+    if not used and (inner / f"{SAMPLE_PREFIX}ports.csv").is_file():
+        fail(f'the tables are one folder down. Try --data "{inner}"')
     if len(used) > 1:
         fail(f"mixed editions in {data_dir}: use one layout only ({', '.join(repr(p + 'ports.csv') for p in used)})")
     prefix = used[0] if used else ""
@@ -82,7 +86,8 @@ def pacific_data() -> dict:
     base = load_data(DEFAULT_DATA)
     if not PACIFIC_JSON.is_file():
         fail(f"missing extract: {PACIFIC_JSON}")
-    records = json.loads(PACIFIC_JSON.read_text(encoding="utf-8"))["records"]
+    preview = json.loads(PACIFIC_JSON.read_text(encoding="utf-8"))
+    records = preview["records"]
 
     def pick(rows, record_id, label):
         for row in rows:
@@ -95,6 +100,7 @@ def pacific_data() -> dict:
     goods = [pick(base["goods"], "G3A656BA", CSV_LABEL)] + [pick(goods_json, i, JSON_LABEL) for i in ("GB9821E5", "GBC1179D")]
     ports = [pick(base["snapshots"].values(), "PC88424C", CSV_LABEL), pick(ports_json, "PFCD6197", JSON_LABEL)]
     sources = [{"source_id": k, "source_url": v} for k, v in base["sources"].items()]
+    sources.extend({"source_id": k, "source_url": v} for k, v in preview["coordinate_sources"].items())
     return build_data(goods, ports, sources)
 
 
@@ -125,6 +131,76 @@ def match_goods(goods: list[dict[str, str]], term: str) -> list[dict[str, str]]:
     needle = term.strip().lower()
     rows = [row for row in goods if needle in row.get("good", "").lower()]
     return sorted(rows, key=lambda row: (year_key(row), row.get("good", "").lower(), row.get("record_id", "")))
+
+
+def place_key(name: str) -> str:
+    return " ".join(name.casefold().split())
+
+
+def covers(row: dict[str, str], start: str, end: str, year: int) -> bool:
+    try:
+        first, last = int(row["year_from"]), int(row["year_to"])
+        if first > last:
+            raise ValueError
+    except (KeyError, ValueError, TypeError):
+        fail(f"invalid years in goods record {row.get('record_id', '?')}")
+    if not first <= year <= last:
+        return False
+    departed = False
+    for stop in row["route"].split(">"):
+        names = place_key(stop).split(" and ")
+        if departed and end in names:
+            return True
+        if start in names:
+            departed = True
+    return False
+
+
+@cache
+def source_access():
+    path = Path(__file__).with_name("source_access.json")
+    return json.loads(path.read_bytes()) if path.is_file() else {}
+
+
+def archive_url(source_id, url):
+    extra = source_access().get(source_id, {})
+    if extra.get("kind") == "archive" and extra["original"] == url:
+        return extra["url"]
+    return None
+
+
+def passage_report(start: str, end: str, year: int, rows: list[dict], data: dict) -> str:
+    heading = f"{start} > {end}"
+    out = [f"{heading} | {year}"]
+    if not rows:
+        out.append("No matching cargo records. The tables cover only selected routes and years.")
+        return "\n".join(out)
+    sources = {}
+    missing = set()
+    for row in rows:
+        basis = row["basis"]
+        if basis == "Order":
+            basis += " (planned movement only)"
+        elif basis == "Trade" and row["year_from"] != row["year_to"]:
+            basis += " (period evidence, no annual sailing confirmed)"
+        out.append(f"{row['good']} | {basis} | {years(row)} | {row['record_id']}{tag(row)}")
+        if row["route"] != heading:
+            out.append(f"  {row['route']}")
+        cited = ids(row.get("source_ids", ""))
+        for key in cited:
+            sources[key] = data["sources"].get(key)
+        if not any(sources[key] for key in cited):
+            cited.append(row["record_id"])
+            sources[row["record_id"]] = row.get("source_url")
+        out.append(f"  Sources: {' '.join(cited)}")
+        missing.update(resolve_stops(row, data)[1])
+    if missing:
+        out.append(f"Port snapshots missing here: {' '.join(sorted(missing))}")
+    for source_id, url in sources.items():
+        out.append(f"[{source_id}] {url or 'unavailable'}")
+        if archive := archive_url(source_id, url):
+            out.append(f"  Archive: {archive}")
+    return "\n".join(out)
 
 
 def resolve_stops(goods_row: dict[str, str], data: dict) -> tuple[list[dict], list[str]]:
@@ -168,7 +244,8 @@ def evidence(goods_row: dict[str, str], data: dict) -> tuple[str, str | None, li
 
 
 def text_report(term: str, rows: list[dict[str, str]], data: dict, data_dir: Path) -> str:
-    out = [f"Age of Sail Trade join | cargo '{term}' | data {data_dir}"]
+    title = f"cargo '{term}'" if term else "all cargoes"
+    out = [f"Age of Sail Trade join | {title} | data {data_dir}"]
     if not rows:
         out.append(f"No cargo rows match '{term}'.")
         return "\n".join(out)
@@ -200,6 +277,8 @@ def text_report(term: str, rows: list[dict[str, str]], data: dict, data_dir: Pat
             unresolved_all.extend(unresolved_sources)
         if url:
             out.append(f"  evidence: {'[' + source_id + '] ' if source_id else ''}{url}")
+            if archive := archive_url(source_id, url):
+                out.append(f"  Archive: {archive}")
         else:
             out.append("  evidence: none")
     if unresolved_all:
@@ -310,7 +389,11 @@ def geojson_collection(term: str, rows: list[dict[str, str]], data: dict) -> dic
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter,
+                                     allow_abbrev=False)
+    parser.add_argument("--from", dest="start", metavar="PLACE", help="earlier place in the written route")
+    parser.add_argument("--to", dest="end", metavar="PLACE", help="later place in the written route")
+    parser.add_argument("--year", type=int, help="year within the record's dates, including both endpoints")
     parser.add_argument("cargo", nargs="?", default=None, help="cargo term matched against goods.good (substring, case-insensitive; quote multi-word terms); optional with --pacific")
     parser.add_argument("--data", metavar="DIR", help=f"data directory (default: {DEFAULT_DATA}); accepts plain, {SAMPLE_PREFIX}* (free ZIP) or {PRODUCT_PREFIX}* (paid) names, one edition only")
     parser.add_argument("--geojson", action="store_true", help="print a GeoJSON FeatureCollection of linked port points instead of the text report")
@@ -318,8 +401,12 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     if args.pacific and args.data:
         parser.error("--pacific cannot be combined with --data")
-    if args.cargo is None and not (args.pacific or args.geojson):
-        parser.error("the following arguments are required: cargo")
+    passage = any(value is not None for value in (args.start, args.end, args.year))
+    if passage:
+        if not (args.start and args.start.strip() and args.end and args.end.strip() and args.year and args.year > 0):
+            parser.error("supply --from PLACE --to PLACE --year YEAR together, with a positive year")
+    elif args.cargo is None and not (args.pacific or args.geojson):
+        parser.error("supply a cargo, --from/--to/--year, --pacific or --geojson")
     term = args.cargo or ""
     if args.pacific:
         data_dir, data = f"demo: {CSV_LABEL} + {JSON_LABEL}", pacific_data()
@@ -329,8 +416,18 @@ def main(argv: list[str] | None = None) -> int:
             fail(f"data directory not found: {data_dir}")
         data = load_data(data_dir)
     rows = match_goods(data["goods"], term)
+    if passage:
+        start, end = place_key(args.start), place_key(args.end)
+        rows = [row for row in rows if covers(row, start, end, args.year)]
     if args.geojson:
-        print(json.dumps(geojson_collection(term, rows, data), indent=2, ensure_ascii=False))
+        collection = geojson_collection(term, rows, data)
+        if passage:
+            collection["passage"] = {"from": args.start, "to": args.end, "year": args.year}
+        print(json.dumps(collection, indent=2, ensure_ascii=False))
+    elif passage:
+        print(passage_report(args.start.strip(), args.end.strip(), args.year, rows, data))
+        if not (args.pacific or args.data) and {start, end} == {"manila", "acapulco"}:
+            print("For the separate 1571-1815 preview on this crossing, add --pacific.")
     else:
         print(text_report(term, rows, data, data_dir))
     return 0

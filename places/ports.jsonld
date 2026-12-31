@@ -222,7 +222,7 @@
             {
               "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=8",
               "title": "S20C2C81 · Tin / Malacca consignment",
-              "uri": "https://ecommons.cornell.edu/bitstream/1813/57476/1/007.pdf#page=7",
+              "uri": "https://hdl.handle.net/1813/57476",
               "authorityType": "source"
             }
           ],
@@ -554,7 +554,7 @@
             {
               "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=28",
               "title": "S73050CD · Tea / China",
-              "uri": "https://resources.metmuseum.org/resources/metpublications/pdf/China_Trade_Porcelain_Patterns_of_Exchange.pdf#page=10",
+              "uri": "https://web.archive.org/web/20240411043937id_/https://resources.metmuseum.org/resources/metpublications/pdf/China_Trade_Porcelain_Patterns_of_Exchange.pdf#page=10",
               "authorityType": "source"
             },
             {
@@ -618,7 +618,7 @@
             {
               "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=27",
               "title": "S9805519 · Ginseng / Atlantic North America",
-              "uri": "https://resources.metmuseum.org/resources/metpublications/pdf/Chinese_Export_Porcelain_The_Metropolitan_Museum_of_Art_Bulletin_v_60_no_3_Winter_2003.pdf#page=41",
+              "uri": "https://web.archive.org/web/20240330161951id_/https://resources.metmuseum.org/resources/metpublications/pdf/Chinese_Export_Porcelain_The_Metropolitan_Museum_of_Art_Bulletin_v_60_no_3_Winter_2003.pdf#page=41",
               "authorityType": "source"
             },
             {
@@ -688,7 +688,7 @@
             {
               "@id": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/ba9d64c7ac86a3aed56ab22320892f7c6dfcbc2f/data/sources.csv#row=22",
               "title": "SD42C671 · Raw cotton / Western India",
-              "uri": "https://www.lse.ac.uk/Economic-History/Assets/Documents/Research/GEHN/Helsinki/HELSINKIBowen.pdf#page=12",
+              "uri": "https://www.lse.ac.uk/Economic-History/Assets/Documents/Research/GEHN/Helsinki/HELSINKIBowen.pdf#page=10",
               "authorityType": "source"
             }
           ],

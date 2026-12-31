@@ -4,7 +4,7 @@
 
 **Three crates of silk. Three crates of porcelain. Two slots per ship.** Can you bring back 30 silver in three trips?
 
-[Download the free recipe ZIP](https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/cards/silver-run.zip) · [Copy the skill notes](#try-it-in-rpg-maker) · [Check your hand](#check-your-hand)
+[Open the free recipe ZIP](silver-run.zip) · [Copy the skill notes](#try-it-in-rpg-maker) · [Check your hand](#check-your-hand)
 
 ## Try it in RPG Maker
 
@@ -51,23 +51,23 @@ Pack two porcelain on I for 12, two silk on II for 10, then one of each on III f
 
 </details>
 
-Unzip the [free recipes](https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/cards/silver-run.zip). The skill notes are plain text. To change IDs or find exchanges, keep [recipe.py](recipe.py) and [cargo.json](cargo.json) together. Run these commands from that folder with Python 3.10 or later. They work offline with no extra packages and leave your project untouched.
+Unzip the [free recipes](silver-run.zip) or open the `cards` directory in the repository. The skill notes are plain text. Keep [recipe.py](recipe.py) and [cargo.json](cargo.json) together. Run these commands from that folder with Python 3.10 or later. They work offline with no extra packages and leave your project untouched.
 
 ```sh
-python -X utf8 recipe.py
-python -X utf8 recipe.py --notes --first-id 301
-python -X utf8 recipe.py --pairs
-python -X utf8 recipe.py --pair G3A656BA GBC1179D --first-id 47
+python3 -X utf8 recipe.py
+python3 -X utf8 recipe.py --notes --first-id 301
+python3 -X utf8 recipe.py --pairs
+python3 -X utf8 recipe.py --pair G3A656BA GBC1179D --first-id 47
 ```
 
-The first command checks all seven cargo allocations. The second prints three skill templates using IDs 301–303. The last two list possible exchanges and turn a porcelain shipment and its silver return into a two-card version.
+On Windows replace `python3` with `py -3`. The first command checks all seven cargo allocations. The second prints three skill templates using IDs 301–303. The last two list possible exchanges and turn a porcelain shipment and its silver return into a two-card version.
 
 ## Build another trade
 
 The [free three-card extract](cargo.json) gives you two exchanges on the same crossing. We also tried the tool on our [full 102-row cargo table, US$12](https://reseorchai.gumroad.com/l/yowjn?utm_source=github&utm_medium=example&utm_campaign=merchant_cards). It found **nine candidate exchanges across three port pairs**. If you already have edition 1.1, point it at the unpacked goods file.
 
 ```sh
-python -X utf8 recipe.py --goods "age-of-sail-trade-1400-1850-goods.csv" --pairs
+python3 -X utf8 recipe.py --goods "age-of-sail-trade-1400-1850-goods.csv" --pairs
 ```
 
 Two records qualify when they describe different goods, name exactly two distinct port snapshots in reverse order and share at least one calendar year. The list gives you leads for a design. Check the route wording and sources before treating two cargoes as parts of one historical voyage. The smaller [12-row CSV](../data/goods.csv) alone yields zero pairs. We joined it with two rows from the [free Pacific preview](../pacific.json) for this example.

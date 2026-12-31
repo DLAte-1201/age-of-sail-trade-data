@@ -1,0 +1,26 @@
+{
+  "S4AA4C8E": {
+    "kind": "archive",
+    "original": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815",
+    "url": "https://web.archive.org/web/20260719041003/https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815",
+    "note": "Museum essay. The archive URL is also in the catalog subject."
+  },
+  "S0795372": {
+    "kind": "archive",
+    "original": "https://www.usni.org/magazines/proceedings/1934/december/manila-galleons",
+    "url": "https://web.archive.org/web/20251203052547/https://www.usni.org/magazines/proceedings/1934/december/manila-galleons",
+    "note": "December 1934 Proceedings article. The archive URL is also in the catalog subject."
+  },
+  "S7B4061F": {
+    "kind": "archive",
+    "original": "https://www.diva-portal.org/smash/get/diva2%3A740347/FULLTEXT02.pdf#page=11",
+    "url": "https://web.archive.org/web/20240604043640id_/https://www.diva-portal.org/smash/get/diva2:740347/FULLTEXT02.pdf#page=11",
+    "note": "The same DiVA document, PDF page 11."
+  },
+  "SEFF3EBD": {
+    "kind": "independent",
+    "original": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/America/Canada/Navy/_Texts/LONESQ/7%2A.html",
+    "url": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/cienciaorgano/prefLang-en/02cienciaihcn--10navegaciones--05expurdaneta",
+    "note": "Separate Spanish Navy account of Urdaneta's crossing for timeline record EF86D3FC. Search for 8 de octubre de 1565. The original Longstaff chapter may fail TLS verification on Linux."
+  }
+}

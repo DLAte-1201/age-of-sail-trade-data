@@ -86,8 +86,8 @@
     {
       "name": "ports.jsonld",
       "url": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/ports.jsonld",
-      "bytes": 39619,
-      "sha256": "05e6624a0b67cbb21b4810dfa8a605fc3fc0a2e0d43e2c33ab217561ef9b9767"
+      "bytes": 39678,
+      "sha256": "3569bcd4d58e63ebd6beb824a6aeef96c610e9f6ad1f52f86180bd6615e283c0"
     },
     {
       "name": "join-audit.csv",
@@ -98,14 +98,15 @@
     {
       "name": "check_joins.py",
       "url": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/check_joins.py",
-      "bytes": 3763,
-      "sha256": "0b8551520469bfa4572a1503e20d1213df0f8b921affc26b0b4ac3f92c44289e"
+      "bytes": 3947,
+      "sha256": "6acd3de9757d5815b0ba66bd025bd1b90a9c6883513f3123881de21f6f572372"
     },
     {
       "name": "README.md",
       "url": "https://raw.githubusercontent.com/DLAte-1201/age-of-sail-trade-data/main/places/README.md",
-      "bytes": 4538,
-      "sha256": "f5ef8a39350f042a6c02ea69e8a6609a0da07c8bfce7efd2b03431fec5be7a69"
+      "bytes": 4730,
+      "sha256": "e83b3e1c20b5c60c188668da486bc982813d8a069b004294813057d72dd4d210"
     }
-  ]
+  ],
+  "citation_edition": "1.2"
 }
